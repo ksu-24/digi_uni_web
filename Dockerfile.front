@@ -1,7 +1,8 @@
 FROM node:22-alpine3.19
 
 COPY package.json ./package.json
-RUN npm install
+COPY package-lock.json ./package-lock.json
+RUN npm ci
 
 COPY .next ./.next
 COPY public ./public

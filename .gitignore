@@ -1,3 +1,5 @@
 .idea/
 
 **/backups/
+.next/cache/
+.next/trace

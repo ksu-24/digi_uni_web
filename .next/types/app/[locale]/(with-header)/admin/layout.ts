@@ -1,4 +1,4 @@
-// File: C:\ksu\front\app\[locale]\(with-header)\admin\layout.tsx
+// File: /app/app/[locale]/(with-header)/admin/layout.tsx
 import * as entry from '../../../../../../app/[locale]/(with-header)/admin/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

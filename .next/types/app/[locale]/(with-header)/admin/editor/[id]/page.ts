@@ -1,4 +1,4 @@
-// File: C:\ksu\front\app\[locale]\(with-header)\admin\editor\[id]\page.tsx
+// File: /app/app/[locale]/(with-header)/admin/editor/[id]/page.tsx
 import * as entry from '../../../../../../../../app/[locale]/(with-header)/admin/editor/[id]/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

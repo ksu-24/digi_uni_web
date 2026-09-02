@@ -48,6 +48,8 @@ services:
         environment:
             - NEXT_PUBLIC_API_URL=https://digiuni.kspu.edu/back
             - SERVER_API_URL=http://host.docker.internal:8080
+            - NEXT_PUBLIC_SITE_URL=https://digiuni.org
+            - NEXT_PUBLIC_GA_ID=G-YQXG71QKH1
         depends_on:
             - backend
         restart: always
